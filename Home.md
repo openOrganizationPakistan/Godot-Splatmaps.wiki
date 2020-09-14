@@ -3,11 +3,11 @@
 ## What are splatmaps?
 Splatmap is a simple image only containing only solid Red Green Blue and/or alpha colors 
 
-##What the code does?
+## What the code does?
 It takes splatmap extrace easch color chanel individually and appply the complete PBR texture(given by user) to individual area of splatmaps.
 not only that it also takes one subsplatmap to apply to splatmap for enhanced vissuals and Optimizations.
 
-###Requirements for this to use
+### Requirements for this to use
 Godot Splatmaps is actually a shader which takes several parameters to apply to the model's surface below are pre-requisites:
 `Godot engine,
 properly UV unwraped model,
